@@ -1,0 +1,3 @@
+ this library is very old and does not support supergroups and channels, according to [this so question - Telegram Api layer 52, super groups and channels](http://stackoverflow.com/questions/38801700/telegram-api-layer-52-super-groups-and-channels) which says:
+
+> i am java developer . i found telegram java api in github .but this api is old . i want to make new library for java (support channels and superGroups)
